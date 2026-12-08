@@ -61,8 +61,36 @@ re-pin `UPSTREAM` to it and regenerate the patch (see [updating](updating.md)) t
 <!-- compat:start -->
 | n8n release | Result | Checked |
 | --- | --- | --- |
+| `n8n@3.6.0` | Needs attention | 2026-12-08 |
+| `n8n@3.5.4` | Needs attention | 2026-12-07 |
+| `n8n@3.5.3` | Needs attention | 2026-12-05 |
+| `n8n@3.5.2` | Needs attention | 2026-12-04 |
+| `n8n@3.5.1` | Needs attention | 2026-12-03 |
+| `n8n@3.5.0` | Needs attention | 2026-12-01 |
+| `n8n@3.4.5` | Needs attention | 2026-12-07 |
+| `n8n@3.4.4` | Needs attention | 2026-12-05 |
+| `n8n@3.4.3` | Needs attention | 2026-12-04 |
+| `n8n@3.4.2` | Needs attention | 2026-12-03 |
+| `n8n@3.4.1` | Needs attention | 2026-11-26 |
+| `n8n@3.4.0` | Needs attention | 2026-11-24 |
+| `n8n@3.3.0` | Needs attention | 2026-11-17 |
 | `n8n@3.2.2` | Applies cleanly | 2026-11-15 |
 | `n8n@3.2.0` | Needs attention | 2026-11-15 |
+| `n8n@2.50.5` | Needs attention | 2026-11-30 |
+| `n8n@2.50.3` | Needs attention | 2026-11-27 |
+| `n8n@2.50.1` | Needs attention | 2026-11-25 |
+| `n8n@2.49.9` | Needs attention | 2026-11-30 |
+| `n8n@2.49.8` | Needs attention | 2026-11-27 |
+| `n8n@2.49.7` | Needs attention | 2026-11-26 |
+| `n8n@2.49.6` | Needs attention | 2026-11-25 |
+| `n8n@2.49.5` | Needs attention | 2026-11-23 |
+| `n8n@2.49.3` | Needs attention | 2026-11-20 |
+| `n8n@2.49.2` | Needs attention | 2026-11-19 |
+| `n8n@2.49.1` | Needs attention | 2026-11-18 |
+| `n8n@2.48.8` | Applies cleanly | 2026-11-23 |
+| `n8n@2.48.7` | Applies cleanly | 2026-11-20 |
+| `n8n@2.48.6` | Applies cleanly | 2026-11-19 |
+| `n8n@2.48.5` | Applies cleanly | 2026-11-18 |
 | `n8n@2.48.4` | Applies cleanly | 2026-11-15 |
 | `n8n@2.48.2` | Needs attention | 2026-11-15 |
 | `n8n@2.48.1` | Needs attention | 2026-11-15 |
@@ -74,6 +102,7 @@ re-pin `UPSTREAM` to it and regenerate the patch (see [updating](updating.md)) t
 | `n8n@2.47.0` | Needs attention | 2026-11-15 |
 | `n8n@2.46.7` | Older than the supported range | 2026-11-09 |
 | `n8n@2.46.6` | Older than the supported range | 2026-11-08 |
+| `n8n@1.123.97` | Older than the supported range | 2026-11-16 |
 | `n8n@1.123.93` | Older than the supported range | 2026-11-10 |
 <!-- compat:end -->
 
