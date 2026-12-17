@@ -61,8 +61,10 @@ re-pin `UPSTREAM` to it and regenerate the patch (see [updating](updating.md)) t
 <!-- compat:start -->
 | n8n release | Result | Checked |
 | --- | --- | --- |
+| `n8n@3.7.2` | Needs attention | 2026-12-17 |
 | `n8n@3.7.1` | Needs attention | 2026-12-16 |
 | `n8n@3.7.0` | Needs attention | 2026-12-16 |
+| `n8n@3.6.6` | Needs attention | 2026-12-17 |
 | `n8n@3.6.5` | Needs attention | 2026-12-16 |
 | `n8n@3.6.4` | Needs attention | 2026-12-14 |
 | `n8n@3.6.1` | Needs attention | 2026-12-10 |
