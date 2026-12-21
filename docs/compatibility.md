@@ -88,6 +88,7 @@ re-pin `UPSTREAM` to it and regenerate the patch (see [updating](updating.md)) t
 | `n8n@3.3.0` | Needs attention | 2026-11-17 |
 | `n8n@3.2.2` | Applies cleanly | 2026-11-15 |
 | `n8n@3.2.0` | Needs attention | 2026-11-15 |
+| `n8n@2.50.17` | Needs attention | 2026-12-21 |
 | `n8n@2.50.12` | Needs attention | 2026-12-16 |
 | `n8n@2.50.5` | Needs attention | 2026-11-30 |
 | `n8n@2.50.3` | Needs attention | 2026-11-27 |
